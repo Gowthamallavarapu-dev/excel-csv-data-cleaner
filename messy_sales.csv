@@ -1,0 +1,9 @@
+Order_ID,Customer,Category,Price,Quantity
+101,  alice smith ,electronics,500.0,1
+102,BOB JONES,  Electronics ,120.0,2
+103,charlie brown,FURNITURE,,3
+104,  alice smith ,electronics,500.0,4
+105,Diana Prince,furniture ,350.0,5
+106,evan wright,OFFICE,,6
+107,  fiona gallagher,  office,85.0,7
+102,BOB JONES,  Electronics ,120.0,8
